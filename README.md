@@ -4,7 +4,8 @@ Open-source tools and machine-verified proofs to help mathematicians explore har
 
 ## Read this first
 
-**[Scale the Model, Scale the Harness: Unlocking a 2× Leap in Mathematical Reasoning](https://generativeai.pub/scale-the-model-scale-the-harness-unlocking-a-2-leap-in-mathematical-reasoning-231314ab3ea7)** — published in Generative AI on Medium, Nov 2026.
+- **[Scale the Model, Scale the Harness: Unlocking a 2× Leap in Mathematical Reasoning](https://generativeai.pub/scale-the-model-scale-the-harness-unlocking-a-2-leap-in-mathematical-reasoning-231314ab3ea7)** — published in Generative AI on Medium, Nov 2026.
+- **[Climbing Sideways: What 137 Human-Guided Cycles Taught Us About Building AI Harnesses That Discover New Math](https://github.com/dionyziuz/proof_harness/blob/main/docs/articles/climbing-sideways-how-ai-harnesses-discover-new-math.md)** — a computer-science field guide to compiler-verified memory, multi-timescale control loops, lateral pivoting, and human-in-the-loop governance drawn from our Erdős #243 and #263 campaigns.
 
 `proof_harness` wraps any language model in a human-in-the-loop verification loop: every proof step gets checked with real math tools, the loop remembers what worked, and a second pass tries to break the proof before it counts.
 
