@@ -12,7 +12,20 @@ The point: the setup around the model matters as much as the model.
 
 ## The code
 
-**[proof_harness](https://github.com/dionyziuz/proof_harness)** — the harness, open source, with all the test results public so anyone can check them.
+- **[erdos243-palomar](https://github.com/dionyziuz/erdos243-palomar)** — standalone Lean 4 formalization (packaged for the Palomar Registry) and 16-page manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos243-palomar/blob/main/paper/main.pdf)**) with new machine-verified discoveries on **Erdős Problem #243**.
+- **[proof_harness](https://github.com/dionyziuz/proof_harness)** — the human-in-the-loop proving harness, open source, with all test results and full exploratory Lean archives public so anyone can check them.
+
+## New discoveries on Erdős Problem #243 (in plain English)
+
+**The 60-year-old puzzle:** Take an infinite sequence of growing whole numbers where each term is roughly the square of the previous one, and add up their reciprocals ($1/a_0 + 1/a_1 + 1/a_2 + \dots$). Sylvester's classic sequence ($2, 3, 7, 43, 1807, \dots$, where each term is $a_{n-1}^2 - a_{n-1} + 1$) magically telescopes to an exact fraction: $1/2 + 1/3 + 1/7 + 1/43 + \dots = 1$. Since 1964, Paul Erdős, Ernst Straus, and Ronald Graham have asked: **is Sylvester's rule the only way such a fast-growing series can ever add up to a rational number?** The full conjecture is still open.
+
+**Why our results are unique:** Using `proof_harness` (human mathematical direction paired with LLM exploration and strict Lean 4 kernel checking), we proved **three new results that go beyond the existing literature** — each with a complete, self-contained human proof in the **[paper](https://github.com/dionyziuz/erdos243-palomar/blob/main/paper/main.pdf)** and a zero-gap Lean 4 proof in **[erdos243-palomar](https://github.com/dionyziuz/erdos243-palomar)**:
+
+1. **Controlling wobbly sequences, not just smooth ones:** Prior work mostly handled sequences whose growth drifts steadily in one direction. We proved that even if the running growth ratio oscillates up and down, any non-Sylvester rational counterexample must pile up at least linear upward "wobble" (positive variation) — and unless that wobble grows faster than linearly, its terms must eventually share **no common factors at all** (pairwise coprime).
+2. **Exponential repulsion from exact squares:** Any hypothetical counterexample can't just miss Sylvester's formula — it is **exponentially pushed away** from exact squaring ($a_{n+1} = a_n^2$) at every large step. That immediately proves any sequence hitting exact squares infinitely often has an irrational reciprocal sum, and even coming linearly close to $a_n^2$ infinitely often forces the entire tail to lock onto Sylvester's recurrence.
+3. **A razor-sharp cutoff at $[1/2, 3/2)$:** For rounded doubly-exponential sequences $\lfloor \alpha^{2^n} + c \rfloor$ (studied since Aho & Sloane, 1973), we pinned down the exact boundary: a base $\alpha > 1$ producing a rational reciprocal sum exists **if and only if** the shift $c$ lies in $1/2 \le c < 3/2$. At $c = 0$, that proves $\sum 1/\lfloor \alpha^{2^n} \rfloor$ is **irrational for every single $\alpha > 1$** — strengthening earlier results that only ruled out almost all $\alpha$.
+
+*(Honest scope: this does not solve Erdős Problem #243 outright — it narrows any remaining counterexample down to a very tight corridor of wobbly, zero-collision-density, exponentially repelled sequences.)*
 
 ## Me
 
