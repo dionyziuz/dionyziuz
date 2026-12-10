@@ -1,14 +1,16 @@
 # Dionyziuz
 
+Open-source tools and machine-verified proofs to help mathematicians explore harder conjectures, catch subtle proof gaps early, and turn raw ideas into kernel-checked Lean 4 results — even on a single home GPU.
+
 ## Read this first
 
 **[Scale the Model, Scale the Harness: Unlocking a 2× Leap in Mathematical Reasoning](https://generativeai.pub/scale-the-model-scale-the-harness-unlocking-a-2-leap-in-mathematical-reasoning-231314ab3ea7)** — published in Generative AI on Medium, Nov 2026.
 
-I built a system that wraps a language model in a checking loop: every proof step gets verified with real math tools, the system remembers what worked, and a second pass tries to break the proof before it counts.
+`proof_harness` wraps any language model in a human-in-the-loop verification loop: every proof step gets checked with real math tools, the loop remembers what worked, and a second pass tries to break the proof before it counts.
 
-I tested it on 300 hard math problems. A 27B model on one home GPU went from 12.7% to 26.7% solved. Muse went 22% to 46.3%. Gemini Flash went 33.7% to 55.3%. The loop fixed 16–33% of the problems each model got wrong on its own.
+Across 300 hard math problems, a 27B model on one home GPU went from 12.7% to 26.7% solved. Muse went 22% to 46.3%. Gemini Flash went 33.7% to 55.3%. The loop fixed 16–33% of the problems each model got wrong on its own.
 
-The point: the setup around the model matters as much as the model.
+The takeaway: the verification setup around the model matters as much as the model — and anyone can use it.
 
 ## The code
 
@@ -17,7 +19,7 @@ The point: the setup around the model matters as much as the model.
 
 ## Proof harness in action: new discoveries on Erdős Problem #243
 
-Benchmarks are one thing — pushing past known literature on a 60-year-old open math problem is another. As a real-world demonstration of what `proof_harness` can do, I pointed it at **Erdős Problem #243** (human mathematical direction paired with LLM exploration and strict Lean 4 kernel checking).
+Benchmarks are one thing — pushing past known literature on a 60-year-old open math problem is another. As a real-world demonstration of what `proof_harness` makes possible for working mathematicians, applying it to **Erdős Problem #243** (human mathematical direction paired with LLM exploration and strict Lean 4 kernel checking) produced new, machine-checked theorems.
 
 **The 60-year-old puzzle:** Take an infinite sequence of growing whole numbers where each term is roughly the square of the previous one, and add up their reciprocals ($1/a_0 + 1/a_1 + 1/a_2 + \dots$). Sylvester's classic sequence ($2, 3, 7, 43, 1807, \dots$, where each term is $a_{n-1}^2 - a_{n-1} + 1$) magically telescopes to an exact fraction: $1/2 + 1/3 + 1/7 + 1/43 + \dots = 1$. Since 1964, Paul Erdős, Ernst Straus, and Ronald Graham have asked: **is Sylvester's rule the only way such a fast-growing series can ever add up to a rational number?** The full conjecture is still open.
 
