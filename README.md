@@ -15,6 +15,7 @@ The takeaway: the verification setup around the model matters as much as the mod
 
 ## The code
 
+- **[erdos263-palomar](https://github.com/dionyziuz/erdos263-palomar)** — standalone Lean 4 formalization (13 pure-Mathlib theorems, packaged for the Palomar Registry) and manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos263-palomar/blob/main/paper/main.pdf)**) with new machine-verified discoveries on **Erdős Problem #263** (all-real harmonic, logarithmic, iterated-log, sub-harmonic rational powers $0 < a/d < 1$, smooth fractional powers, rational floors, and curvature bands).
 - **[erdos243-palomar](https://github.com/dionyziuz/erdos243-palomar)** — standalone Lean 4 formalization (packaged for the Palomar Registry) and 16-page manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos243-palomar/blob/main/paper/main.pdf)**) with new machine-verified discoveries on **Erdős Problem #243**.
 - **[proof_harness](https://github.com/dionyziuz/proof_harness)** — the human-in-the-loop proving harness, open source, with all test results and full exploratory Lean archives public so anyone can check them.
 
