@@ -1,7 +1,5 @@
 # Dionyziuz
 
-[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039)
-
 Open-source tools and machine-verified proofs to help mathematicians explore harder conjectures, catch subtle proof gaps early, and turn raw ideas into kernel-checked Lean 4 results — even on a single home GPU.
 
 ## Read this first
@@ -17,10 +15,12 @@ The takeaway: the verification setup around the model matters as much as the mod
 
 ## The code
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039)
+
+- **[erdos243-palomar](https://github.com/dionyziuz/erdos243-palomar)** — standalone Lean 4 formalization (**registered in the Palomar Registry**) and 16-page manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos243-palomar/blob/main/paper/main.pdf)**) with machine-verified discoveries on **Erdős Problem #243**.
 - **[erdos699-palomar](https://github.com/dionyziuz/erdos699-palomar)** — standalone Lean 4 formalization (15 pure-Mathlib theorems, packaged for the Palomar Registry) and manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos699-palomar/blob/main/paper/main.pdf)**) establishing partial results and structural reductions on **Erdős Problem #699** (complete central boundary $2j \le n \le 2j+1$, $j \le 2i$, explicit Farey neighborhoods, full sub-power hierarchy $j \le n^{1-\varepsilon}$, linear/polylogarithmic PNT regimes, and $i = 3$ eliminations up to $128 \mid n$ or strict three-bucket $96 \mid n$ Diophantine splits).
 - **[erdos291-palomar](https://github.com/dionyziuz/erdos291-palomar)** — standalone Lean 4 formalization (14 pure-Mathlib theorems, packaged for the Palomar Registry) and manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos291-palomar/blob/main/paper/main.pdf)**) establishing unconditional partial results on **Erdős Problem #291** (base-$p$ digit-sum non-divisibility, multi-prime avoidance, $p$-adic stability, $H_{2^k - 1}$ power-of-two blocks, and harmonic-sum divisibility barriers).
 - **[erdos263-palomar](https://github.com/dionyziuz/erdos263-palomar)** — standalone Lean 4 formalization (13 pure-Mathlib theorems, packaged for the Palomar Registry) and manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos263-palomar/blob/main/paper/main.pdf)**) establishing machine-verified partial theorems on **Erdős Problem #263** (all-real harmonic, logarithmic, iterated-log, sub-harmonic rational powers $0 < a/d < 1$, smooth fractional powers, rational floors, and curvature bands).
-- **[erdos243-palomar](https://github.com/dionyziuz/erdos243-palomar)** [![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039) — standalone Lean 4 formalization (**registered in the Palomar Registry**) and 16-page manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos243-palomar/blob/main/paper/main.pdf)**) with machine-verified discoveries on **Erdős Problem #243**.
 - **[proof_harness](https://github.com/dionyziuz/proof_harness)** — the human-in-the-loop proving harness, open source, with all test results and full exploratory Lean archives public so anyone can check them.
 
 ## Proof harness in action: new discoveries on Erdős Problem #243
