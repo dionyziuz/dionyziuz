@@ -15,7 +15,7 @@ The takeaway: the verification setup around the model matters as much as the mod
 
 ## The code
 
-[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039) [![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-12-000071.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000071)
 
 - **[proof_harness](https://github.com/dionyziuz/proof_harness)** — the human-in-the-loop proving harness, open source, with all test results and full exploratory Lean archives public so anyone can check them.
 - **[erdos243-palomar](https://github.com/dionyziuz/erdos243-palomar)** — standalone Lean 4 formalization (**registered in the Palomar Registry**) and 16-page manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos243-palomar/blob/main/paper/main.pdf)**) with machine-verified discoveries on **Erdős Problem #243**.
