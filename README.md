@@ -15,6 +15,8 @@ The takeaway: the verification setup around the model matters as much as the mod
 
 ## The code
 
+**Merged into [Google DeepMind's formal-conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10232)** — Erdős Problem #243 variants (Dec 2026).
+
 [![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039)
 
 - **[proof_harness](https://github.com/dionyziuz/proof_harness)** — the human-in-the-loop proving harness, open source, with all test results and full exploratory Lean archives public so anyone can check them.
