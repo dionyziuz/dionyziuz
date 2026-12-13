@@ -15,12 +15,12 @@ The takeaway: the verification setup around the model matters as much as the mod
 
 ## The code
 
-[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039) [![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-12-000071.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000071)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039)
 
+- **[proof_harness](https://github.com/dionyziuz/proof_harness)** — the human-in-the-loop proving harness, open source, with all test results and full exploratory Lean archives public so anyone can check them.
 - **[pseudoprimes-order2-palomar](https://github.com/dionyziuz/pseudoprimes-order2-palomar)** — standalone Lean 4 formalization (7 pure-Mathlib theorems, joint work with **Joris Perrenet**) and companion manuscript (**[Read the PDF](https://github.com/dionyziuz/pseudoprimes-order2-palomar/blob/main/paper/main.pdf)**) on **base-2 pseudoprimes, reciprocal orders of 2, and Carmichael numbers** (formalizing Perrenet's exponent-lossless $S_2 \to P_2$ transfer law, explicit $F_2(x) < 5\sqrt{x}/\log x$, an unconditional balanced-corridor shifted-semiprime relativization barrier, subexponential $\mathrm{KS}(\varepsilon)$ upper & $\mathrm{SP}$ lower bounds, an Olson $p$-group adaptation of AGP 1994 for Carmichael numbers, and conditional $\mathrm{FS}(\theta \le 1/3)$ closure for Murty–Srinivasan).
 - **[erdos243-palomar](https://github.com/dionyziuz/erdos243-palomar)** — standalone Lean 4 formalization (**registered in the Palomar Registry as [`PALOMAR-2026-12-11-000039`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039)**) and 16-page manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos243-palomar/blob/main/paper/main.pdf)**) with machine-verified discoveries beyond literature on **Erdős Problem #243**.
 - **[erdos257-palomar](https://github.com/dionyziuz/erdos257-palomar)** — standalone Lean 4 formalization (15 pure-Mathlib theorems across 3 elementary engines, packaged for the Palomar Registry) and manuscript (**[Read the PDF](https://github.com/dionyziuz/erdos257-palomar/blob/main/paper/main.pdf)**) on **divergent-reciprocal Lambert subseries for Erdős Problem #257** (cyclotomic prime-window $Q_D$-invariance without Dirichlet $L$-functions, zero-density binary quadratic norm forms $a^2+b^2$ and $x^2+ky^2$, $S(Q_D)$ monoids, orthogonal cofinite prime parity-flip for $\omega/\Omega$, and general-base $P$-smooth divisible gaps).
-- **[proof_harness](https://github.com/dionyziuz/proof_harness)** — the human-in-the-loop proving harness, open source, with all test results and full exploratory Lean archives public so anyone can check them.
 
 ## Proof harness in action: new discoveries on Erdős Problem #243
 
