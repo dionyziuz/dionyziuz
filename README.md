@@ -17,7 +17,7 @@ The takeaway: the verification setup around the model matters as much as the mod
 
 **Merged into [Google DeepMind's formal-conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10232)** — Erdős Problem #243 variants (Dec 2026).
 
-[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039)
+[![formal-conjectures](https://img.shields.io/badge/formal--conjectures-merged-4285F4)](https://github.com/google-deepmind/formal-conjectures/pull/10232) [![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-11-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000039)
 
 - **[proof_harness](https://github.com/dionyziuz/proof_harness)** — the human-in-the-loop proving harness, open source, with all test results and full exploratory Lean archives public so anyone can check them.
 - **[pseudoprimes-order2-palomar](https://github.com/dionyziuz/pseudoprimes-order2-palomar)** — standalone Lean 4 formalization (7 pure-Mathlib theorems, joint work with **Joris Perrenet**) and companion manuscript (**[Read the PDF](https://github.com/dionyziuz/pseudoprimes-order2-palomar/blob/main/paper/main.pdf)**) on **base-2 pseudoprimes, reciprocal orders of 2, and Carmichael numbers** (formalizing Perrenet's exponent-lossless $S_2 \to P_2$ transfer law, explicit $F_2(x) < 5\sqrt{x}/\log x$, an unconditional balanced-corridor shifted-semiprime relativization barrier, subexponential $\mathrm{KS}(\varepsilon)$ upper & $\mathrm{SP}$ lower bounds, an Olson $p$-group adaptation of AGP 1994 for Carmichael numbers, and conditional $\mathrm{FS}(\theta \le 1/3)$ closure for Murty–Srinivasan).
